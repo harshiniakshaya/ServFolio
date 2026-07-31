@@ -1,0 +1,101 @@
+# ── Environment & Secrets ──────────────────────────────────────────────────────
+# Match .env in root and any directory/subdirectory
+.env
+.env.*
+.env.local
+.env.development
+.env.test
+.env.production
+*.env
+**/.env
+**/.env.*
+**/*.env
+!**/env.example
+!**/.env.example
+
+*.pem
+*.key
+secrets/
+
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.env/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# ── Node / React / Vite ────────────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/build/
+.npm
+.yarn/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Uploads (user-generated content) ──────────────────────────────────────────
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.mp4
+
+# ── Database / Migration artifacts ────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+alembic.ini.local
+migrations/versions/__pycache__/
+
+# ── OS & Editor ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs & Temp files ──────────────────────────────────────────────────────────
+*.log
+logs/
+*.tmp
+*.bak
+*.orig
